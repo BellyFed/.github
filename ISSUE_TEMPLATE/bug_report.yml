@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a broken setup step, link, manifest, or connector issue
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the issue and the expected behavior.
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: Client or environment
+      placeholder: e.g. Claude Code, Codex CLI, OpenCode, ChatGPT, Grok, Cursor
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Exact steps or commands that reproduce the problem. Avoid sharing tokens or private account details.
+    validations:
+      required: true

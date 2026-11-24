@@ -1,0 +1,11 @@
+name: Documentation or feature suggestion
+description: Suggest an improvement to a guide, manifest, or client integration
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to improve?
+      description: Describe the use case and proposed improvement.
+    validations:
+      required: true
